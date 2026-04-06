@@ -3,8 +3,11 @@ export function quizView({ session, country }) {
 
   return `
     <main class="shell quiz-shell">
-      <p class="eyebrow">For S.Y</p>
-      <p>${session.category} 퀴즈</p>
+      <div class="quiz-topbar">
+        <p class="eyebrow">For S.Y</p>
+        <button type="button" class="ghost-button" data-action="go-home">처음으로 돌아가기</button>
+      </div>
+      <p class="quiz-label">${session.category} 퀴즈</p>
       <div aria-label="quiz progress">
         <div aria-hidden="true">
           <div style="width:${session.progressPercent}%;"></div>

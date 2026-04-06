@@ -215,12 +215,33 @@ figure {
   align-items: start;
 }
 
-.quiz-shell > .eyebrow {
+.quiz-shell > .quiz-topbar {
   grid-column: 1 / -1;
   grid-row: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.quiz-shell > p:not(.eyebrow) {
+.ghost-button {
+  min-height: auto;
+  padding: 0;
+  background: transparent;
+  color: var(--text-muted);
+  box-shadow: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ghost-button:hover,
+.ghost-button:active {
+  transform: none;
+  box-shadow: none;
+}
+
+.quiz-shell > .quiz-label {
   grid-column: 1;
   grid-row: 2;
   align-self: start;
@@ -362,6 +383,10 @@ button:focus-visible {
 
   .quiz-shell {
     gap: 10px;
+  }
+
+  .ghost-button {
+    font-size: 0.8rem;
   }
 
   .quiz-shell > div[aria-label='quiz progress'] {
