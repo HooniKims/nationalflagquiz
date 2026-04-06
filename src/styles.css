@@ -207,10 +207,10 @@ figure {
 
 .quiz-shell {
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-rows: auto minmax(0, 1fr) auto auto auto;
+  grid-template-rows: auto auto minmax(0, 1fr) auto auto;
   gap: clamp(10px, 2vh, 20px);
   overflow: hidden;
-  align-items: stretch;
+  align-items: start;
 }
 
 .quiz-shell > .eyebrow {
@@ -262,6 +262,7 @@ figure {
   min-height: 0;
   display: grid;
   place-items: center;
+  align-self: stretch;
   padding: clamp(12px, 2vh, 18px);
   border-radius: calc(var(--radius-xl) - 8px);
   background:
@@ -295,8 +296,9 @@ img[data-flag-image] {
   width: min(100%, clamp(240px, 72vw, 440px));
   justify-self: center;
   display: grid;
-  gap: 4px;
-  min-height: 72px;
+  gap: 6px;
+  align-content: center;
+  min-height: 112px;
   padding: 14px 18px;
   border-radius: var(--radius-lg);
   background: rgba(255, 251, 245, 0.88);
@@ -314,15 +316,22 @@ img[data-flag-image] {
   font-size: clamp(1.15rem, 4.5vw, 1.6rem);
   font-weight: 600;
   letter-spacing: -0.03em;
+  min-height: 1.4em;
 }
 
 .quiz-shell > section p:nth-child(2) {
   color: var(--text-muted);
+  min-height: 1.3em;
 }
 
 .quiz-shell > section p:nth-child(3) {
   font-size: 0.9rem;
   color: var(--text-muted);
+  min-height: 1.25em;
+}
+
+.location-line.is-hidden {
+  visibility: hidden;
 }
 
 .quiz-shell > button {
@@ -372,7 +381,7 @@ button:focus-visible {
   }
 
   .quiz-shell > section {
-    min-height: 64px;
+    min-height: 104px;
     padding: 12px 14px;
   }
 }

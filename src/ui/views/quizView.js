@@ -14,10 +14,10 @@ export function quizView({ session, country }) {
       <figure>
         <img src="${country.flagUrl}" alt="${country.nameEn} flag" data-flag-image />
       </figure>
-      <section aria-live="polite">
+      <section aria-live="polite" class="answer-frame">
         <p data-answer-ko>${isRevealed ? country.nameKo : ''}</p>
         <p data-answer-en>${isRevealed ? country.nameEn : ''}</p>
-        ${isRevealed ? `<p>${country.locationLabel}</p>` : ''}
+        <p class="location-line${isRevealed ? '' : ' is-hidden'}">${isRevealed ? country.locationLabel : ''}</p>
       </section>
       <button type="button" data-action="${isRevealed ? 'next-question' : 'reveal-answer'}">
         ${isRevealed ? '다음 문제' : '정답 보기'}
