@@ -29,6 +29,29 @@ describe('normalizeCountries', () => {
         region: 'Americas'
       })
     ).toBe('남아메리카');
+
+    expect(
+      deriveCategory({
+        region: 'Americas',
+        subregion: 'Caribbean'
+      })
+    ).toBe('북아메리카');
+
+    expect(
+      deriveCategory({
+        region: 'Americas',
+        subregion: 'South America'
+      })
+    ).toBe('남아메리카');
+  });
+
+  it('keeps oceania as its own default category', () => {
+    expect(
+      deriveCategory({
+        continents: ['Oceania'],
+        region: 'Oceania'
+      })
+    ).toBe('오세아니아');
   });
 
   it('keeps the location label user-facing when americas only has a broad region fallback', () => {

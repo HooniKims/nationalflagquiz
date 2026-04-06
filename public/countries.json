@@ -67,8 +67,8 @@
     "iso2": "GU",
     "nameKo": "괌",
     "nameEn": "Guam",
-    "category": "기타",
-    "locationLabel": "기타 · 미크로네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 미크로네시아",
     "flagUrl": "https://flagcdn.com/gu.svg"
   },
   {
@@ -130,8 +130,8 @@
     "iso2": "NR",
     "nameKo": "나우루",
     "nameEn": "Nauru",
-    "category": "기타",
-    "locationLabel": "기타 · 미크로네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 미크로네시아",
     "flagUrl": "https://flagcdn.com/nr.svg"
   },
   {
@@ -202,8 +202,8 @@
     "iso2": "NF",
     "nameKo": "노퍽 섬",
     "nameEn": "Norfolk Island",
-    "category": "기타",
-    "locationLabel": "기타 · Australia and New Zealand",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · Australia and New Zealand",
     "flagUrl": "https://flagcdn.com/nf.svg"
   },
   {
@@ -211,8 +211,8 @@
     "iso2": "NC",
     "nameKo": "누벨칼레도니",
     "nameEn": "New Caledonia",
-    "category": "기타",
-    "locationLabel": "기타 · 멜라네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 멜라네시아",
     "flagUrl": "https://flagcdn.com/nc.svg"
   },
   {
@@ -220,8 +220,8 @@
     "iso2": "NZ",
     "nameKo": "뉴질랜드",
     "nameEn": "New Zealand",
-    "category": "기타",
-    "locationLabel": "기타 · Australia and New Zealand",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · Australia and New Zealand",
     "flagUrl": "https://flagcdn.com/nz.svg"
   },
   {
@@ -229,8 +229,8 @@
     "iso2": "NU",
     "nameKo": "니우에",
     "nameEn": "Niue",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/nu.svg"
   },
   {
@@ -310,8 +310,8 @@
     "iso2": "TL",
     "nameKo": "동티모르",
     "nameEn": "Timor-Leste",
-    "category": "아시아",
-    "locationLabel": "아시아 · 동남아시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 동남아시아",
     "flagUrl": "https://flagcdn.com/tl.svg"
   },
   {
@@ -454,8 +454,8 @@
     "iso2": "MH",
     "nameKo": "마셜 제도",
     "nameEn": "Marshall Islands",
-    "category": "기타",
-    "locationLabel": "기타 · 미크로네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 미크로네시아",
     "flagUrl": "https://flagcdn.com/mh.svg"
   },
   {
@@ -634,8 +634,8 @@
     "iso2": "UM",
     "nameKo": "미국령 군소 제도",
     "nameEn": "United States Minor Outlying Islands",
-    "category": "기타",
-    "locationLabel": "기타 · 북아메리카",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 북아메리카",
     "flagUrl": "https://flagcdn.com/um.svg"
   },
   {
@@ -661,8 +661,8 @@
     "iso2": "FM",
     "nameKo": "미크로네시아",
     "nameEn": "Micronesia",
-    "category": "기타",
-    "locationLabel": "기타 · 미크로네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 미크로네시아",
     "flagUrl": "https://flagcdn.com/fm.svg"
   },
   {
@@ -670,8 +670,8 @@
     "iso2": "VU",
     "nameKo": "바누아투",
     "nameEn": "Vanuatu",
-    "category": "기타",
-    "locationLabel": "기타 · 멜라네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 멜라네시아",
     "flagUrl": "https://flagcdn.com/vu.svg"
   },
   {
@@ -850,8 +850,8 @@
     "iso2": "MP",
     "nameKo": "북마리아나 제도",
     "nameEn": "Northern Mariana Islands",
-    "category": "기타",
-    "locationLabel": "기타 · 미크로네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 미크로네시아",
     "flagUrl": "https://flagcdn.com/mp.svg"
   },
   {
@@ -895,8 +895,8 @@
     "iso2": "WS",
     "nameKo": "사모아",
     "nameEn": "Samoa",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/ws.svg"
   },
   {
@@ -1048,8 +1048,8 @@
     "iso2": "SB",
     "nameKo": "솔로몬 제도",
     "nameEn": "Solomon Islands",
-    "category": "기타",
-    "locationLabel": "기타 · 멜라네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 멜라네시아",
     "flagUrl": "https://flagcdn.com/sb.svg"
   },
   {
@@ -1210,8 +1210,8 @@
     "iso2": "AS",
     "nameKo": "아메리칸사모아",
     "nameEn": "American Samoa",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/as.svg"
   },
   {
@@ -1444,8 +1444,8 @@
     "iso2": "WF",
     "nameKo": "왈리스 푸투나",
     "nameEn": "Wallis and Futuna",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/wf.svg"
   },
   {
@@ -1867,8 +1867,8 @@
     "iso2": "CK",
     "nameKo": "쿡 제도",
     "nameEn": "Cook Islands",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/ck.svg"
   },
   {
@@ -1912,8 +1912,8 @@
     "iso2": "KI",
     "nameKo": "키리바시",
     "nameEn": "Kiribati",
-    "category": "기타",
-    "locationLabel": "기타 · 미크로네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 미크로네시아",
     "flagUrl": "https://flagcdn.com/ki.svg"
   },
   {
@@ -1984,8 +1984,8 @@
     "iso2": "TK",
     "nameKo": "토켈라우",
     "nameEn": "Tokelau",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/tk.svg"
   },
   {
@@ -1993,8 +1993,8 @@
     "iso2": "TO",
     "nameKo": "통가",
     "nameEn": "Tonga",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/to.svg"
   },
   {
@@ -2011,8 +2011,8 @@
     "iso2": "TV",
     "nameKo": "투발루",
     "nameEn": "Tuvalu",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/tv.svg"
   },
   {
@@ -2065,8 +2065,8 @@
     "iso2": "PG",
     "nameKo": "파푸아뉴기니",
     "nameEn": "Papua New Guinea",
-    "category": "기타",
-    "locationLabel": "기타 · 멜라네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 멜라네시아",
     "flagUrl": "https://flagcdn.com/pg.svg"
   },
   {
@@ -2074,8 +2074,8 @@
     "iso2": "PW",
     "nameKo": "팔라우",
     "nameEn": "Palau",
-    "category": "기타",
-    "locationLabel": "기타 · 미크로네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 미크로네시아",
     "flagUrl": "https://flagcdn.com/pw.svg"
   },
   {
@@ -2173,8 +2173,8 @@
     "iso2": "PF",
     "nameKo": "프랑스령 폴리네시아",
     "nameEn": "French Polynesia",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/pf.svg"
   },
   {
@@ -2209,8 +2209,8 @@
     "iso2": "PN",
     "nameKo": "핏케언 제도",
     "nameEn": "Pitcairn Islands",
-    "category": "기타",
-    "locationLabel": "기타 · 폴리네시아",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · 폴리네시아",
     "flagUrl": "https://flagcdn.com/pn.svg"
   },
   {
@@ -2236,8 +2236,8 @@
     "iso2": "AU",
     "nameKo": "호주",
     "nameEn": "Australia",
-    "category": "기타",
-    "locationLabel": "기타 · Australia and New Zealand",
+    "category": "오세아니아",
+    "locationLabel": "오세아니아 · Australia and New Zealand",
     "flagUrl": "https://flagcdn.com/au.svg"
   },
   {

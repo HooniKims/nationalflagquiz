@@ -16,7 +16,14 @@ const CATEGORY_BY_REGION = new Map([
   ['asia', '아시아'],
   ['europe', '유럽'],
   ['africa', '아프리카'],
-  ['americas', '기타'],
+  ['oceania', '오세아니아'],
+  ['north america', '북아메리카'],
+  ['south america', '남아메리카']
+]);
+
+const CATEGORY_BY_SUBREGION = new Map([
+  ['caribbean', '북아메리카'],
+  ['central america', '북아메리카'],
   ['north america', '북아메리카'],
   ['south america', '남아메리카']
 ]);
@@ -64,7 +71,12 @@ function mapLocationValue(value) {
 
 export function deriveCategory(country) {
   const primaryContinent = country?.continents?.find(Boolean);
-  return mapCategoryValue(primaryContinent) || mapCategoryValue(country?.region) || '기타';
+  return (
+    mapCategoryValue(primaryContinent) ||
+    CATEGORY_BY_SUBREGION.get(normalizeText(country?.subregion).toLowerCase()) ||
+    mapCategoryValue(country?.region) ||
+    '기타'
+  );
 }
 
 export function deriveLocationLabel(country, category) {
