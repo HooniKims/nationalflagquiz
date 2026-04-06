@@ -124,10 +124,12 @@ figure {
 
 .eyebrow {
   color: var(--text-muted);
-  font-size: 0.82rem;
-  font-style: italic;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: 'Segoe Script', 'Snell Roundhand', 'Brush Script MT', 'Apple Chancery', cursive;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: none;
 }
 
 .home-shell,
@@ -350,7 +352,7 @@ button:focus-visible {
 @media (max-width: 560px) {
   .shell {
     width: 100%;
-    padding: 14px;
+    padding: 24px 14px 14px;
   }
 
   .shell::before {
