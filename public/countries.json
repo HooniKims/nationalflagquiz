@@ -22,8 +22,8 @@
     "iso2": "GY",
     "nameKo": "가이아나",
     "nameEn": "Guyana",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/gy.svg"
   },
   {
@@ -49,8 +49,8 @@
     "iso2": "GP",
     "nameKo": "과들루프",
     "nameEn": "Guadeloupe",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/gp.svg"
   },
   {
@@ -58,8 +58,8 @@
     "iso2": "GT",
     "nameKo": "과테말라",
     "nameEn": "Guatemala",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 중앙아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 중앙아메리카",
     "flagUrl": "https://flagcdn.com/gt.svg"
   },
   {
@@ -76,8 +76,8 @@
     "iso2": "GD",
     "nameKo": "그레나다",
     "nameEn": "Grenada",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/gd.svg"
   },
   {
@@ -94,8 +94,8 @@
     "iso2": "GL",
     "nameKo": "그린란드",
     "nameEn": "Greenland",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 북아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카",
     "flagUrl": "https://flagcdn.com/gl.svg"
   },
   {
@@ -247,8 +247,8 @@
     "iso2": "NI",
     "nameKo": "니카라과",
     "nameEn": "Nicaragua",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 중앙아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 중앙아메리카",
     "flagUrl": "https://flagcdn.com/ni.svg"
   },
   {
@@ -283,8 +283,8 @@
     "iso2": "DM",
     "nameKo": "도미니카",
     "nameEn": "Dominica",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/dm.svg"
   },
   {
@@ -292,8 +292,8 @@
     "iso2": "DO",
     "nameKo": "도미니카 공화국",
     "nameEn": "Dominican Republic",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/do.svg"
   },
   {
@@ -445,8 +445,8 @@
     "iso2": "MQ",
     "nameKo": "마르티니크",
     "nameEn": "Martinique",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/mq.svg"
   },
   {
@@ -517,8 +517,8 @@
     "iso2": "MX",
     "nameKo": "멕시코",
     "nameEn": "Mexico",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 북아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카",
     "flagUrl": "https://flagcdn.com/mx.svg"
   },
   {
@@ -580,8 +580,8 @@
     "iso2": "MS",
     "nameKo": "몬트세랫",
     "nameEn": "Montserrat",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/ms.svg"
   },
   {
@@ -625,8 +625,8 @@
     "iso2": "US",
     "nameKo": "미국",
     "nameEn": "United States",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 북아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카",
     "flagUrl": "https://flagcdn.com/us.svg"
   },
   {
@@ -634,8 +634,8 @@
     "iso2": "UM",
     "nameKo": "미국령 군소 제도",
     "nameEn": "United States Minor Outlying Islands",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 북아메리카",
+    "category": "기타",
+    "locationLabel": "기타 · 북아메리카",
     "flagUrl": "https://flagcdn.com/um.svg"
   },
   {
@@ -643,8 +643,8 @@
     "iso2": "VI",
     "nameKo": "미국령 버진아일랜드",
     "nameEn": "United States Virgin Islands",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/vi.svg"
   },
   {
@@ -688,8 +688,8 @@
     "iso2": "BB",
     "nameKo": "바베이도스",
     "nameEn": "Barbados",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/bb.svg"
   },
   {
@@ -706,8 +706,8 @@
     "iso2": "BS",
     "nameKo": "바하마",
     "nameEn": "Bahamas",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/bs.svg"
   },
   {
@@ -724,8 +724,8 @@
     "iso2": "BM",
     "nameKo": "버뮤다",
     "nameEn": "Bermuda",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 북아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카",
     "flagUrl": "https://flagcdn.com/bm.svg"
   },
   {
@@ -742,8 +742,8 @@
     "iso2": "VE",
     "nameKo": "베네수엘라",
     "nameEn": "Venezuela",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/ve.svg"
   },
   {
@@ -778,8 +778,8 @@
     "iso2": "BZ",
     "nameKo": "벨리즈",
     "nameEn": "Belize",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 중앙아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 중앙아메리카",
     "flagUrl": "https://flagcdn.com/bz.svg"
   },
   {
@@ -805,8 +805,8 @@
     "iso2": "BO",
     "nameKo": "볼리비아",
     "nameEn": "Bolivia",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/bo.svg"
   },
   {
@@ -877,8 +877,8 @@
     "iso2": "BR",
     "nameKo": "브라질",
     "nameEn": "Brazil",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/br.svg"
   },
   {
@@ -940,8 +940,8 @@
     "iso2": "MF",
     "nameKo": "생마르탱",
     "nameEn": "Saint Martin",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/mf.svg"
   },
   {
@@ -949,8 +949,8 @@
     "iso2": "BL",
     "nameKo": "생바르텔레미",
     "nameEn": "Saint Barthélemy",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/bl.svg"
   },
   {
@@ -958,8 +958,8 @@
     "iso2": "PM",
     "nameKo": "생피에르 미클롱",
     "nameEn": "Saint Pierre and Miquelon",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 북아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카",
     "flagUrl": "https://flagcdn.com/pm.svg"
   },
   {
@@ -1003,8 +1003,8 @@
     "iso2": "LC",
     "nameKo": "세인트루시아",
     "nameEn": "Saint Lucia",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/lc.svg"
   },
   {
@@ -1012,8 +1012,8 @@
     "iso2": "VC",
     "nameKo": "세인트빈센트 그레나딘",
     "nameEn": "Saint Vincent and the Grenadines",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/vc.svg"
   },
   {
@@ -1021,8 +1021,8 @@
     "iso2": "KN",
     "nameKo": "세인트키츠 네비스",
     "nameEn": "Saint Kitts and Nevis",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/kn.svg"
   },
   {
@@ -1066,8 +1066,8 @@
     "iso2": "SR",
     "nameKo": "수리남",
     "nameEn": "Suriname",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/sr.svg"
   },
   {
@@ -1156,8 +1156,8 @@
     "iso2": "SX",
     "nameKo": "신트마르턴",
     "nameEn": "Sint Maarten",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/sx.svg"
   },
   {
@@ -1183,8 +1183,8 @@
     "iso2": "AW",
     "nameKo": "아루바",
     "nameEn": "Aruba",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/aw.svg"
   },
   {
@@ -1201,8 +1201,8 @@
     "iso2": "AR",
     "nameKo": "아르헨티나",
     "nameEn": "Argentina",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/ar.svg"
   },
   {
@@ -1228,8 +1228,8 @@
     "iso2": "HT",
     "nameKo": "아이티",
     "nameEn": "Haiti",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/ht.svg"
   },
   {
@@ -1300,8 +1300,8 @@
     "iso2": "AG",
     "nameKo": "앤티가 바부다",
     "nameEn": "Antigua and Barbuda",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/ag.svg"
   },
   {
@@ -1309,8 +1309,8 @@
     "iso2": "AI",
     "nameKo": "앵귈라",
     "nameEn": "Anguilla",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/ai.svg"
   },
   {
@@ -1345,8 +1345,8 @@
     "iso2": "EC",
     "nameKo": "에콰도르",
     "nameEn": "Ecuador",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/ec.svg"
   },
   {
@@ -1363,8 +1363,8 @@
     "iso2": "SV",
     "nameKo": "엘살바도르",
     "nameEn": "El Salvador",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 중앙아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 중앙아메리카",
     "flagUrl": "https://flagcdn.com/sv.svg"
   },
   {
@@ -1381,8 +1381,8 @@
     "iso2": "VG",
     "nameKo": "영국령 버진아일랜드",
     "nameEn": "British Virgin Islands",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/vg.svg"
   },
   {
@@ -1426,8 +1426,8 @@
     "iso2": "HN",
     "nameKo": "온두라스",
     "nameEn": "Honduras",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 중앙아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 중앙아메리카",
     "flagUrl": "https://flagcdn.com/hn.svg"
   },
   {
@@ -1471,8 +1471,8 @@
     "iso2": "UY",
     "nameKo": "우루과이",
     "nameEn": "Uruguay",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/uy.svg"
   },
   {
@@ -1570,8 +1570,8 @@
     "iso2": "JM",
     "nameKo": "자메이카",
     "nameEn": "Jamaica",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/jm.svg"
   },
   {
@@ -1687,8 +1687,8 @@
     "iso2": "CL",
     "nameKo": "칠레",
     "nameEn": "Chile",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/cl.svg"
   },
   {
@@ -1696,8 +1696,8 @@
     "iso2": "BQ",
     "nameKo": "카리브 네덜란드",
     "nameEn": "Caribbean Netherlands",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/bq.svg"
   },
   {
@@ -1750,8 +1750,8 @@
     "iso2": "CA",
     "nameKo": "캐나다",
     "nameEn": "Canada",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 북아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카",
     "flagUrl": "https://flagcdn.com/ca.svg"
   },
   {
@@ -1768,8 +1768,8 @@
     "iso2": "KY",
     "nameKo": "케이맨 제도",
     "nameEn": "Cayman Islands",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/ky.svg"
   },
   {
@@ -1795,8 +1795,8 @@
     "iso2": "CR",
     "nameKo": "코스타리카",
     "nameEn": "Costa Rica",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 중앙아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 중앙아메리카",
     "flagUrl": "https://flagcdn.com/cr.svg"
   },
   {
@@ -1822,8 +1822,8 @@
     "iso2": "CO",
     "nameKo": "콜롬비아",
     "nameEn": "Colombia",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/co.svg"
   },
   {
@@ -1849,8 +1849,8 @@
     "iso2": "CU",
     "nameKo": "쿠바",
     "nameEn": "Cuba",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/cu.svg"
   },
   {
@@ -1876,8 +1876,8 @@
     "iso2": "CW",
     "nameKo": "퀴라소",
     "nameEn": "Curaçao",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/cw.svg"
   },
   {
@@ -1957,8 +1957,8 @@
     "iso2": "TC",
     "nameKo": "터크스 케이커스 제도",
     "nameEn": "Turks and Caicos Islands",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/tc.svg"
   },
   {
@@ -2029,8 +2029,8 @@
     "iso2": "TT",
     "nameKo": "트리니다드 토바고",
     "nameEn": "Trinidad and Tobago",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/tt.svg"
   },
   {
@@ -2038,8 +2038,8 @@
     "iso2": "PA",
     "nameKo": "파나마",
     "nameEn": "Panama",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 중앙아메리카",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 중앙아메리카",
     "flagUrl": "https://flagcdn.com/pa.svg"
   },
   {
@@ -2047,8 +2047,8 @@
     "iso2": "PY",
     "nameKo": "파라과이",
     "nameEn": "Paraguay",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/py.svg"
   },
   {
@@ -2101,8 +2101,8 @@
     "iso2": "PE",
     "nameKo": "페루",
     "nameEn": "Peru",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/pe.svg"
   },
   {
@@ -2119,8 +2119,8 @@
     "iso2": "FK",
     "nameKo": "포클랜드 제도",
     "nameEn": "Falkland Islands",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/fk.svg"
   },
   {
@@ -2137,8 +2137,8 @@
     "iso2": "PR",
     "nameKo": "푸에르토리코",
     "nameEn": "Puerto Rico",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 카리브해",
+    "category": "북아메리카",
+    "locationLabel": "북아메리카 · 카리브해",
     "flagUrl": "https://flagcdn.com/pr.svg"
   },
   {
@@ -2155,8 +2155,8 @@
     "iso2": "GF",
     "nameKo": "프랑스령 기아나",
     "nameEn": "French Guiana",
-    "category": "아메리카",
-    "locationLabel": "아메리카 · 남아메리카",
+    "category": "남아메리카",
+    "locationLabel": "남아메리카",
     "flagUrl": "https://flagcdn.com/gf.svg"
   },
   {
