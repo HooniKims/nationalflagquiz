@@ -1,61 +1,18 @@
-:root {
-  color-scheme: light;
-  font-family: system-ui, sans-serif;
-  background: #f7f2ea;
-  color: #201815;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html,
 body {
-  min-height: 100%;
   margin: 0;
-}
-
-body {
-  min-height: 100vh;
-  background:
-    radial-gradient(circle at top, rgba(255, 255, 255, 0.9), transparent 45%),
-    linear-gradient(180deg, #fbf7f0 0%, #efe5d8 100%);
+  font-family: sans-serif;
+  background: #f6f2ea;
+  color: #1f1a17;
 }
 
 .shell {
-  min-height: 100vh;
+  min-height: 100dvh;
   display: grid;
   place-items: center;
   padding: 24px;
-  text-align: center;
 }
 
 .eyebrow {
   margin: 0 0 12px;
   font-style: italic;
-  letter-spacing: 0.08em;
-}
-
-.home-shell h1 {
-  margin: 0;
-  font-size: clamp(2.25rem, 6vw, 4.5rem);
-  line-height: 1.05;
-}
-
-.home-actions {
-  margin-top: 28px;
-  display: grid;
-  gap: 12px;
-}
-
-.home-actions button {
-  min-width: min(100%, 18rem);
-  padding: 14px 20px;
-  border: 1px solid rgba(32, 24, 21, 0.14);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.72);
-  color: inherit;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
 }
