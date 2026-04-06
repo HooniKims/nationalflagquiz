@@ -1,0 +1,86 @@
+[
+  {
+    "name": {
+      "common": "South Korea",
+      "official": "Republic of Korea"
+    },
+    "translations": {
+      "kor": {
+        "common": "대한민국",
+        "official": "대한민국"
+      }
+    },
+    "cca2": "KR",
+    "cca3": "KOR",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "continents": ["Asia"],
+    "landlocked": false,
+    "flags": {
+      "svg": "https://flagcdn.com/kr.svg"
+    }
+  },
+  {
+    "name": {
+      "common": "Japan",
+      "official": "Japan"
+    },
+    "translations": {
+      "kor": {
+        "common": "일본",
+        "official": "일본국"
+      }
+    },
+    "cca2": "JP",
+    "cca3": "JPN",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "continents": ["Asia"],
+    "landlocked": false,
+    "flags": {
+      "svg": "https://flagcdn.com/jp.svg"
+    }
+  },
+  {
+    "name": {
+      "common": "Iceland",
+      "official": "Iceland"
+    },
+    "translations": {
+      "kor": {
+        "common": "아이슬란드",
+        "official": "아이슬란드"
+      }
+    },
+    "cca2": "IS",
+    "cca3": "ISL",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "continents": ["Europe"],
+    "landlocked": false,
+    "flags": {
+      "svg": "https://flagcdn.com/is.svg"
+    }
+  },
+  {
+    "name": {
+      "common": "Fiji",
+      "official": "Republic of Fiji"
+    },
+    "translations": {
+      "kor": {
+        "common": "피지",
+        "official": "피지 공화국"
+      }
+    },
+    "cca2": "FJ",
+    "cca3": "FJI",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "continents": ["Oceania"],
+    "landlocked": false,
+    "flags": {
+      "svg": "https://flagcdn.com/fj.svg"
+    }
+  }
+]

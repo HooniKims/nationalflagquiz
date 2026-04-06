@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "gh",
+    "iso2": "GH",
+    "nameKo": "가나",
+    "nameEn": "Ghana",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/gh.svg"
+  },
+  {
+    "id": "ga",
+    "iso2": "GA",
+    "nameKo": "가봉",
+    "nameEn": "Gabon",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/ga.svg"
+  },
+  {
+    "id": "gy",
+    "iso2": "GY",
+    "nameKo": "가이아나",
+    "nameEn": "Guyana",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/gy.svg"
+  },
+  {
+    "id": "gm",
+    "iso2": "GM",
+    "nameKo": "감비아",
+    "nameEn": "Gambia",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/gm.svg"
+  },
+  {
+    "id": "gg",
+    "iso2": "GG",
+    "nameKo": "건지 섬",
+    "nameEn": "Guernsey",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/gg.svg"
+  },
+  {
+    "id": "gp",
+    "iso2": "GP",
+    "nameKo": "과들루프",
+    "nameEn": "Guadeloupe",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/gp.svg"
+  },
+  {
+    "id": "gt",
+    "iso2": "GT",
+    "nameKo": "과테말라",
+    "nameEn": "Guatemala",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 중앙아메리카",
+    "flagUrl": "https://flagcdn.com/gt.svg"
+  },
+  {
+    "id": "gu",
+    "iso2": "GU",
+    "nameKo": "괌",
+    "nameEn": "Guam",
+    "category": "기타",
+    "locationLabel": "기타 · 미크로네시아",
+    "flagUrl": "https://flagcdn.com/gu.svg"
+  },
+  {
+    "id": "gd",
+    "iso2": "GD",
+    "nameKo": "그레나다",
+    "nameEn": "Grenada",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/gd.svg"
+  },
+  {
+    "id": "gr",
+    "iso2": "GR",
+    "nameKo": "그리스",
+    "nameEn": "Greece",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/gr.svg"
+  },
+  {
+    "id": "gl",
+    "iso2": "GL",
+    "nameKo": "그린란드",
+    "nameEn": "Greenland",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 북아메리카",
+    "flagUrl": "https://flagcdn.com/gl.svg"
+  },
+  {
+    "id": "gn",
+    "iso2": "GN",
+    "nameKo": "기니",
+    "nameEn": "Guinea",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/gn.svg"
+  },
+  {
+    "id": "gw",
+    "iso2": "GW",
+    "nameKo": "기니비사우",
+    "nameEn": "Guinea-Bissau",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/gw.svg"
+  },
+  {
+    "id": "na",
+    "iso2": "NA",
+    "nameKo": "나미비아",
+    "nameEn": "Namibia",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 남아프리카",
+    "flagUrl": "https://flagcdn.com/na.svg"
+  },
+  {
+    "id": "nr",
+    "iso2": "NR",
+    "nameKo": "나우루",
+    "nameEn": "Nauru",
+    "category": "기타",
+    "locationLabel": "기타 · 미크로네시아",
+    "flagUrl": "https://flagcdn.com/nr.svg"
+  },
+  {
+    "id": "ng",
+    "iso2": "NG",
+    "nameKo": "나이지리아",
+    "nameEn": "Nigeria",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/ng.svg"
+  },
+  {
+    "id": "aq",
+    "iso2": "AQ",
+    "nameKo": "남극",
+    "nameEn": "Antarctica",
+    "category": "기타",
+    "locationLabel": "기타 · Antarctic",
+    "flagUrl": "https://flagcdn.com/aq.svg"
+  },
+  {
+    "id": "ss",
+    "iso2": "SS",
+    "nameKo": "남수단",
+    "nameEn": "South Sudan",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/ss.svg"
+  },
+  {
+    "id": "za",
+    "iso2": "ZA",
+    "nameKo": "남아프리카 공화국",
+    "nameEn": "South Africa",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 남아프리카",
+    "flagUrl": "https://flagcdn.com/za.svg"
+  },
+  {
+    "id": "nl",
+    "iso2": "NL",
+    "nameKo": "네덜란드",
+    "nameEn": "Netherlands",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/nl.svg"
+  },
+  {
+    "id": "np",
+    "iso2": "NP",
+    "nameKo": "네팔",
+    "nameEn": "Nepal",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/np.svg"
+  },
+  {
+    "id": "no",
+    "iso2": "NO",
+    "nameKo": "노르웨이",
+    "nameEn": "Norway",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/no.svg"
+  },
+  {
+    "id": "nf",
+    "iso2": "NF",
+    "nameKo": "노퍽 섬",
+    "nameEn": "Norfolk Island",
+    "category": "기타",
+    "locationLabel": "기타 · Australia and New Zealand",
+    "flagUrl": "https://flagcdn.com/nf.svg"
+  },
+  {
+    "id": "nc",
+    "iso2": "NC",
+    "nameKo": "누벨칼레도니",
+    "nameEn": "New Caledonia",
+    "category": "기타",
+    "locationLabel": "기타 · 멜라네시아",
+    "flagUrl": "https://flagcdn.com/nc.svg"
+  },
+  {
+    "id": "nz",
+    "iso2": "NZ",
+    "nameKo": "뉴질랜드",
+    "nameEn": "New Zealand",
+    "category": "기타",
+    "locationLabel": "기타 · Australia and New Zealand",
+    "flagUrl": "https://flagcdn.com/nz.svg"
+  },
+  {
+    "id": "nu",
+    "iso2": "NU",
+    "nameKo": "니우에",
+    "nameEn": "Niue",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/nu.svg"
+  },
+  {
+    "id": "ne",
+    "iso2": "NE",
+    "nameKo": "니제르",
+    "nameEn": "Niger",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/ne.svg"
+  },
+  {
+    "id": "ni",
+    "iso2": "NI",
+    "nameKo": "니카라과",
+    "nameEn": "Nicaragua",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 중앙아메리카",
+    "flagUrl": "https://flagcdn.com/ni.svg"
+  },
+  {
+    "id": "tw",
+    "iso2": "TW",
+    "nameKo": "대만",
+    "nameEn": "Taiwan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동아시아",
+    "flagUrl": "https://flagcdn.com/tw.svg"
+  },
+  {
+    "id": "kr",
+    "iso2": "KR",
+    "nameKo": "대한민국",
+    "nameEn": "South Korea",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동해 인근",
+    "flagUrl": "https://flagcdn.com/kr.svg"
+  },
+  {
+    "id": "dk",
+    "iso2": "DK",
+    "nameKo": "덴마크",
+    "nameEn": "Denmark",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/dk.svg"
+  },
+  {
+    "id": "dm",
+    "iso2": "DM",
+    "nameKo": "도미니카",
+    "nameEn": "Dominica",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/dm.svg"
+  },
+  {
+    "id": "do",
+    "iso2": "DO",
+    "nameKo": "도미니카 공화국",
+    "nameEn": "Dominican Republic",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/do.svg"
+  },
+  {
+    "id": "de",
+    "iso2": "DE",
+    "nameKo": "독일",
+    "nameEn": "Germany",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/de.svg"
+  },
+  {
+    "id": "tl",
+    "iso2": "TL",
+    "nameKo": "동티모르",
+    "nameEn": "Timor-Leste",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/tl.svg"
+  },
+  {
+    "id": "la",
+    "iso2": "LA",
+    "nameKo": "라오스",
+    "nameEn": "Laos",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/la.svg"
+  },
+  {
+    "id": "lr",
+    "iso2": "LR",
+    "nameKo": "라이베리아",
+    "nameEn": "Liberia",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/lr.svg"
+  },
+  {
+    "id": "lv",
+    "iso2": "LV",
+    "nameKo": "라트비아",
+    "nameEn": "Latvia",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/lv.svg"
+  },
+  {
+    "id": "ru",
+    "iso2": "RU",
+    "nameKo": "러시아",
+    "nameEn": "Russia",
+    "category": "유럽",
+    "locationLabel": "유럽 · 동유럽",
+    "flagUrl": "https://flagcdn.com/ru.svg"
+  },
+  {
+    "id": "lb",
+    "iso2": "LB",
+    "nameKo": "레바논",
+    "nameEn": "Lebanon",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/lb.svg"
+  },
+  {
+    "id": "ls",
+    "iso2": "LS",
+    "nameKo": "레소토",
+    "nameEn": "Lesotho",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 남아프리카",
+    "flagUrl": "https://flagcdn.com/ls.svg"
+  },
+  {
+    "id": "re",
+    "iso2": "RE",
+    "nameKo": "레위니옹",
+    "nameEn": "Réunion",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/re.svg"
+  },
+  {
+    "id": "ro",
+    "iso2": "RO",
+    "nameKo": "루마니아",
+    "nameEn": "Romania",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/ro.svg"
+  },
+  {
+    "id": "lu",
+    "iso2": "LU",
+    "nameKo": "룩셈부르크",
+    "nameEn": "Luxembourg",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/lu.svg"
+  },
+  {
+    "id": "rw",
+    "iso2": "RW",
+    "nameKo": "르완다",
+    "nameEn": "Rwanda",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/rw.svg"
+  },
+  {
+    "id": "ly",
+    "iso2": "LY",
+    "nameKo": "리비아",
+    "nameEn": "Libya",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 북아프리카",
+    "flagUrl": "https://flagcdn.com/ly.svg"
+  },
+  {
+    "id": "lt",
+    "iso2": "LT",
+    "nameKo": "리투아니아",
+    "nameEn": "Lithuania",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/lt.svg"
+  },
+  {
+    "id": "li",
+    "iso2": "LI",
+    "nameKo": "리히텐슈타인",
+    "nameEn": "Liechtenstein",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/li.svg"
+  },
+  {
+    "id": "mg",
+    "iso2": "MG",
+    "nameKo": "마다가스카르",
+    "nameEn": "Madagascar",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/mg.svg"
+  },
+  {
+    "id": "mq",
+    "iso2": "MQ",
+    "nameKo": "마르티니크",
+    "nameEn": "Martinique",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/mq.svg"
+  },
+  {
+    "id": "mh",
+    "iso2": "MH",
+    "nameKo": "마셜 제도",
+    "nameEn": "Marshall Islands",
+    "category": "기타",
+    "locationLabel": "기타 · 미크로네시아",
+    "flagUrl": "https://flagcdn.com/mh.svg"
+  },
+  {
+    "id": "yt",
+    "iso2": "YT",
+    "nameKo": "마요트",
+    "nameEn": "Mayotte",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/yt.svg"
+  },
+  {
+    "id": "mo",
+    "iso2": "MO",
+    "nameKo": "마카오",
+    "nameEn": "Macau",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동아시아",
+    "flagUrl": "https://flagcdn.com/mo.svg"
+  },
+  {
+    "id": "mw",
+    "iso2": "MW",
+    "nameKo": "말라위",
+    "nameEn": "Malawi",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/mw.svg"
+  },
+  {
+    "id": "my",
+    "iso2": "MY",
+    "nameKo": "말레이시아",
+    "nameEn": "Malaysia",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/my.svg"
+  },
+  {
+    "id": "ml",
+    "iso2": "ML",
+    "nameKo": "말리",
+    "nameEn": "Mali",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/ml.svg"
+  },
+  {
+    "id": "im",
+    "iso2": "IM",
+    "nameKo": "맨섬",
+    "nameEn": "Isle of Man",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/im.svg"
+  },
+  {
+    "id": "mx",
+    "iso2": "MX",
+    "nameKo": "멕시코",
+    "nameEn": "Mexico",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 북아메리카",
+    "flagUrl": "https://flagcdn.com/mx.svg"
+  },
+  {
+    "id": "mc",
+    "iso2": "MC",
+    "nameKo": "모나코",
+    "nameEn": "Monaco",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/mc.svg"
+  },
+  {
+    "id": "ma",
+    "iso2": "MA",
+    "nameKo": "모로코",
+    "nameEn": "Morocco",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 북아프리카",
+    "flagUrl": "https://flagcdn.com/ma.svg"
+  },
+  {
+    "id": "mu",
+    "iso2": "MU",
+    "nameKo": "모리셔스",
+    "nameEn": "Mauritius",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/mu.svg"
+  },
+  {
+    "id": "mr",
+    "iso2": "MR",
+    "nameKo": "모리타니",
+    "nameEn": "Mauritania",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/mr.svg"
+  },
+  {
+    "id": "mz",
+    "iso2": "MZ",
+    "nameKo": "모잠비크",
+    "nameEn": "Mozambique",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/mz.svg"
+  },
+  {
+    "id": "me",
+    "iso2": "ME",
+    "nameKo": "몬테네그로",
+    "nameEn": "Montenegro",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/me.svg"
+  },
+  {
+    "id": "ms",
+    "iso2": "MS",
+    "nameKo": "몬트세랫",
+    "nameEn": "Montserrat",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/ms.svg"
+  },
+  {
+    "id": "md",
+    "iso2": "MD",
+    "nameKo": "몰도바",
+    "nameEn": "Moldova",
+    "category": "유럽",
+    "locationLabel": "유럽 · 동유럽",
+    "flagUrl": "https://flagcdn.com/md.svg"
+  },
+  {
+    "id": "mv",
+    "iso2": "MV",
+    "nameKo": "몰디브",
+    "nameEn": "Maldives",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/mv.svg"
+  },
+  {
+    "id": "mt",
+    "iso2": "MT",
+    "nameKo": "몰타",
+    "nameEn": "Malta",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/mt.svg"
+  },
+  {
+    "id": "mn",
+    "iso2": "MN",
+    "nameKo": "몽골",
+    "nameEn": "Mongolia",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동아시아",
+    "flagUrl": "https://flagcdn.com/mn.svg"
+  },
+  {
+    "id": "us",
+    "iso2": "US",
+    "nameKo": "미국",
+    "nameEn": "United States",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 북아메리카",
+    "flagUrl": "https://flagcdn.com/us.svg"
+  },
+  {
+    "id": "um",
+    "iso2": "UM",
+    "nameKo": "미국령 군소 제도",
+    "nameEn": "United States Minor Outlying Islands",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 북아메리카",
+    "flagUrl": "https://flagcdn.com/um.svg"
+  },
+  {
+    "id": "vi",
+    "iso2": "VI",
+    "nameKo": "미국령 버진아일랜드",
+    "nameEn": "United States Virgin Islands",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/vi.svg"
+  },
+  {
+    "id": "mm",
+    "iso2": "MM",
+    "nameKo": "미얀마",
+    "nameEn": "Myanmar",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/mm.svg"
+  },
+  {
+    "id": "fm",
+    "iso2": "FM",
+    "nameKo": "미크로네시아",
+    "nameEn": "Micronesia",
+    "category": "기타",
+    "locationLabel": "기타 · 미크로네시아",
+    "flagUrl": "https://flagcdn.com/fm.svg"
+  },
+  {
+    "id": "vu",
+    "iso2": "VU",
+    "nameKo": "바누아투",
+    "nameEn": "Vanuatu",
+    "category": "기타",
+    "locationLabel": "기타 · 멜라네시아",
+    "flagUrl": "https://flagcdn.com/vu.svg"
+  },
+  {
+    "id": "bh",
+    "iso2": "BH",
+    "nameKo": "바레인",
+    "nameEn": "Bahrain",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/bh.svg"
+  },
+  {
+    "id": "bb",
+    "iso2": "BB",
+    "nameKo": "바베이도스",
+    "nameEn": "Barbados",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/bb.svg"
+  },
+  {
+    "id": "va",
+    "iso2": "VA",
+    "nameKo": "바티칸",
+    "nameEn": "Vatican City",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/va.svg"
+  },
+  {
+    "id": "bs",
+    "iso2": "BS",
+    "nameKo": "바하마",
+    "nameEn": "Bahamas",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/bs.svg"
+  },
+  {
+    "id": "bd",
+    "iso2": "BD",
+    "nameKo": "방글라데시",
+    "nameEn": "Bangladesh",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/bd.svg"
+  },
+  {
+    "id": "bm",
+    "iso2": "BM",
+    "nameKo": "버뮤다",
+    "nameEn": "Bermuda",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 북아메리카",
+    "flagUrl": "https://flagcdn.com/bm.svg"
+  },
+  {
+    "id": "bj",
+    "iso2": "BJ",
+    "nameKo": "베냉",
+    "nameEn": "Benin",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/bj.svg"
+  },
+  {
+    "id": "ve",
+    "iso2": "VE",
+    "nameKo": "베네수엘라",
+    "nameEn": "Venezuela",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/ve.svg"
+  },
+  {
+    "id": "vn",
+    "iso2": "VN",
+    "nameKo": "베트남",
+    "nameEn": "Vietnam",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/vn.svg"
+  },
+  {
+    "id": "be",
+    "iso2": "BE",
+    "nameKo": "벨기에",
+    "nameEn": "Belgium",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/be.svg"
+  },
+  {
+    "id": "by",
+    "iso2": "BY",
+    "nameKo": "벨라루스",
+    "nameEn": "Belarus",
+    "category": "유럽",
+    "locationLabel": "유럽 · 동유럽",
+    "flagUrl": "https://flagcdn.com/by.svg"
+  },
+  {
+    "id": "bz",
+    "iso2": "BZ",
+    "nameKo": "벨리즈",
+    "nameEn": "Belize",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 중앙아메리카",
+    "flagUrl": "https://flagcdn.com/bz.svg"
+  },
+  {
+    "id": "ba",
+    "iso2": "BA",
+    "nameKo": "보스니아 헤르체고비나",
+    "nameEn": "Bosnia and Herzegovina",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/ba.svg"
+  },
+  {
+    "id": "bw",
+    "iso2": "BW",
+    "nameKo": "보츠와나",
+    "nameEn": "Botswana",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 남아프리카",
+    "flagUrl": "https://flagcdn.com/bw.svg"
+  },
+  {
+    "id": "bo",
+    "iso2": "BO",
+    "nameKo": "볼리비아",
+    "nameEn": "Bolivia",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/bo.svg"
+  },
+  {
+    "id": "bi",
+    "iso2": "BI",
+    "nameKo": "부룬디",
+    "nameEn": "Burundi",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/bi.svg"
+  },
+  {
+    "id": "bf",
+    "iso2": "BF",
+    "nameKo": "부르키나파소",
+    "nameEn": "Burkina Faso",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/bf.svg"
+  },
+  {
+    "id": "bv",
+    "iso2": "BV",
+    "nameKo": "부베 섬",
+    "nameEn": "Bouvet Island",
+    "category": "기타",
+    "locationLabel": "기타 · Antarctic",
+    "flagUrl": "https://flagcdn.com/bv.svg"
+  },
+  {
+    "id": "bt",
+    "iso2": "BT",
+    "nameKo": "부탄",
+    "nameEn": "Bhutan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/bt.svg"
+  },
+  {
+    "id": "mp",
+    "iso2": "MP",
+    "nameKo": "북마리아나 제도",
+    "nameEn": "Northern Mariana Islands",
+    "category": "기타",
+    "locationLabel": "기타 · 미크로네시아",
+    "flagUrl": "https://flagcdn.com/mp.svg"
+  },
+  {
+    "id": "mk",
+    "iso2": "MK",
+    "nameKo": "북마케도니아",
+    "nameEn": "North Macedonia",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/mk.svg"
+  },
+  {
+    "id": "bg",
+    "iso2": "BG",
+    "nameKo": "불가리아",
+    "nameEn": "Bulgaria",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/bg.svg"
+  },
+  {
+    "id": "br",
+    "iso2": "BR",
+    "nameKo": "브라질",
+    "nameEn": "Brazil",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/br.svg"
+  },
+  {
+    "id": "bn",
+    "iso2": "BN",
+    "nameKo": "브루나이",
+    "nameEn": "Brunei",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/bn.svg"
+  },
+  {
+    "id": "ws",
+    "iso2": "WS",
+    "nameKo": "사모아",
+    "nameEn": "Samoa",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/ws.svg"
+  },
+  {
+    "id": "sa",
+    "iso2": "SA",
+    "nameKo": "사우디아라비아",
+    "nameEn": "Saudi Arabia",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/sa.svg"
+  },
+  {
+    "id": "gs",
+    "iso2": "GS",
+    "nameKo": "사우스조지아 사우스샌드위치 제도",
+    "nameEn": "South Georgia",
+    "category": "기타",
+    "locationLabel": "기타 · Antarctic",
+    "flagUrl": "https://flagcdn.com/gs.svg"
+  },
+  {
+    "id": "sm",
+    "iso2": "SM",
+    "nameKo": "산마리노",
+    "nameEn": "San Marino",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/sm.svg"
+  },
+  {
+    "id": "st",
+    "iso2": "ST",
+    "nameKo": "상투메 프린시페",
+    "nameEn": "São Tomé and Príncipe",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/st.svg"
+  },
+  {
+    "id": "mf",
+    "iso2": "MF",
+    "nameKo": "생마르탱",
+    "nameEn": "Saint Martin",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/mf.svg"
+  },
+  {
+    "id": "bl",
+    "iso2": "BL",
+    "nameKo": "생바르텔레미",
+    "nameEn": "Saint Barthélemy",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/bl.svg"
+  },
+  {
+    "id": "pm",
+    "iso2": "PM",
+    "nameKo": "생피에르 미클롱",
+    "nameEn": "Saint Pierre and Miquelon",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 북아메리카",
+    "flagUrl": "https://flagcdn.com/pm.svg"
+  },
+  {
+    "id": "eh",
+    "iso2": "EH",
+    "nameKo": "서사하라",
+    "nameEn": "Western Sahara",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 북아프리카",
+    "flagUrl": "https://flagcdn.com/eh.svg"
+  },
+  {
+    "id": "sn",
+    "iso2": "SN",
+    "nameKo": "세네갈",
+    "nameEn": "Senegal",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/sn.svg"
+  },
+  {
+    "id": "rs",
+    "iso2": "RS",
+    "nameKo": "세르비아",
+    "nameEn": "Serbia",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/rs.svg"
+  },
+  {
+    "id": "sc",
+    "iso2": "SC",
+    "nameKo": "세이셸",
+    "nameEn": "Seychelles",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/sc.svg"
+  },
+  {
+    "id": "lc",
+    "iso2": "LC",
+    "nameKo": "세인트루시아",
+    "nameEn": "Saint Lucia",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/lc.svg"
+  },
+  {
+    "id": "vc",
+    "iso2": "VC",
+    "nameKo": "세인트빈센트 그레나딘",
+    "nameEn": "Saint Vincent and the Grenadines",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/vc.svg"
+  },
+  {
+    "id": "kn",
+    "iso2": "KN",
+    "nameKo": "세인트키츠 네비스",
+    "nameEn": "Saint Kitts and Nevis",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/kn.svg"
+  },
+  {
+    "id": "sh",
+    "iso2": "SH",
+    "nameKo": "세인트헬레나",
+    "nameEn": "Saint Helena, Ascension and Tristan da Cunha",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/sh.svg"
+  },
+  {
+    "id": "so",
+    "iso2": "SO",
+    "nameKo": "소말리아",
+    "nameEn": "Somalia",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/so.svg"
+  },
+  {
+    "id": "sb",
+    "iso2": "SB",
+    "nameKo": "솔로몬 제도",
+    "nameEn": "Solomon Islands",
+    "category": "기타",
+    "locationLabel": "기타 · 멜라네시아",
+    "flagUrl": "https://flagcdn.com/sb.svg"
+  },
+  {
+    "id": "sd",
+    "iso2": "SD",
+    "nameKo": "수단",
+    "nameEn": "Sudan",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 북아프리카",
+    "flagUrl": "https://flagcdn.com/sd.svg"
+  },
+  {
+    "id": "sr",
+    "iso2": "SR",
+    "nameKo": "수리남",
+    "nameEn": "Suriname",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/sr.svg"
+  },
+  {
+    "id": "lk",
+    "iso2": "LK",
+    "nameKo": "스리랑카",
+    "nameEn": "Sri Lanka",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/lk.svg"
+  },
+  {
+    "id": "sj",
+    "iso2": "SJ",
+    "nameKo": "스발바르 얀마옌 제도",
+    "nameEn": "Svalbard and Jan Mayen",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/sj.svg"
+  },
+  {
+    "id": "se",
+    "iso2": "SE",
+    "nameKo": "스웨덴",
+    "nameEn": "Sweden",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/se.svg"
+  },
+  {
+    "id": "ch",
+    "iso2": "CH",
+    "nameKo": "스위스",
+    "nameEn": "Switzerland",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/ch.svg"
+  },
+  {
+    "id": "es",
+    "iso2": "ES",
+    "nameKo": "스페인",
+    "nameEn": "Spain",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/es.svg"
+  },
+  {
+    "id": "sk",
+    "iso2": "SK",
+    "nameKo": "슬로바키아",
+    "nameEn": "Slovakia",
+    "category": "유럽",
+    "locationLabel": "유럽 · Central Europe",
+    "flagUrl": "https://flagcdn.com/sk.svg"
+  },
+  {
+    "id": "si",
+    "iso2": "SI",
+    "nameKo": "슬로베니아",
+    "nameEn": "Slovenia",
+    "category": "유럽",
+    "locationLabel": "유럽 · Central Europe",
+    "flagUrl": "https://flagcdn.com/si.svg"
+  },
+  {
+    "id": "sy",
+    "iso2": "SY",
+    "nameKo": "시리아",
+    "nameEn": "Syria",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/sy.svg"
+  },
+  {
+    "id": "sl",
+    "iso2": "SL",
+    "nameKo": "시에라리온",
+    "nameEn": "Sierra Leone",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/sl.svg"
+  },
+  {
+    "id": "sx",
+    "iso2": "SX",
+    "nameKo": "신트마르턴",
+    "nameEn": "Sint Maarten",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/sx.svg"
+  },
+  {
+    "id": "sg",
+    "iso2": "SG",
+    "nameKo": "싱가포르",
+    "nameEn": "Singapore",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/sg.svg"
+  },
+  {
+    "id": "ae",
+    "iso2": "AE",
+    "nameKo": "아랍에미리트",
+    "nameEn": "United Arab Emirates",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/ae.svg"
+  },
+  {
+    "id": "aw",
+    "iso2": "AW",
+    "nameKo": "아루바",
+    "nameEn": "Aruba",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/aw.svg"
+  },
+  {
+    "id": "am",
+    "iso2": "AM",
+    "nameKo": "아르메니아",
+    "nameEn": "Armenia",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/am.svg"
+  },
+  {
+    "id": "ar",
+    "iso2": "AR",
+    "nameKo": "아르헨티나",
+    "nameEn": "Argentina",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/ar.svg"
+  },
+  {
+    "id": "as",
+    "iso2": "AS",
+    "nameKo": "아메리칸사모아",
+    "nameEn": "American Samoa",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/as.svg"
+  },
+  {
+    "id": "is",
+    "iso2": "IS",
+    "nameKo": "아이슬란드",
+    "nameEn": "Iceland",
+    "category": "유럽",
+    "locationLabel": "유럽 인근 · 북대서양",
+    "flagUrl": "https://flagcdn.com/is.svg"
+  },
+  {
+    "id": "ht",
+    "iso2": "HT",
+    "nameKo": "아이티",
+    "nameEn": "Haiti",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/ht.svg"
+  },
+  {
+    "id": "ie",
+    "iso2": "IE",
+    "nameKo": "아일랜드",
+    "nameEn": "Ireland",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/ie.svg"
+  },
+  {
+    "id": "az",
+    "iso2": "AZ",
+    "nameKo": "아제르바이잔",
+    "nameEn": "Azerbaijan",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서아시아",
+    "flagUrl": "https://flagcdn.com/az.svg"
+  },
+  {
+    "id": "af",
+    "iso2": "AF",
+    "nameKo": "아프가니스탄",
+    "nameEn": "Afghanistan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/af.svg"
+  },
+  {
+    "id": "ad",
+    "iso2": "AD",
+    "nameKo": "안도라",
+    "nameEn": "Andorra",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/ad.svg"
+  },
+  {
+    "id": "al",
+    "iso2": "AL",
+    "nameKo": "알바니아",
+    "nameEn": "Albania",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/al.svg"
+  },
+  {
+    "id": "dz",
+    "iso2": "DZ",
+    "nameKo": "알제리",
+    "nameEn": "Algeria",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 북아프리카",
+    "flagUrl": "https://flagcdn.com/dz.svg"
+  },
+  {
+    "id": "ao",
+    "iso2": "AO",
+    "nameKo": "앙골라",
+    "nameEn": "Angola",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/ao.svg"
+  },
+  {
+    "id": "ag",
+    "iso2": "AG",
+    "nameKo": "앤티가 바부다",
+    "nameEn": "Antigua and Barbuda",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/ag.svg"
+  },
+  {
+    "id": "ai",
+    "iso2": "AI",
+    "nameKo": "앵귈라",
+    "nameEn": "Anguilla",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/ai.svg"
+  },
+  {
+    "id": "er",
+    "iso2": "ER",
+    "nameKo": "에리트레아",
+    "nameEn": "Eritrea",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/er.svg"
+  },
+  {
+    "id": "sz",
+    "iso2": "SZ",
+    "nameKo": "에스와티니",
+    "nameEn": "Eswatini",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 남아프리카",
+    "flagUrl": "https://flagcdn.com/sz.svg"
+  },
+  {
+    "id": "ee",
+    "iso2": "EE",
+    "nameKo": "에스토니아",
+    "nameEn": "Estonia",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/ee.svg"
+  },
+  {
+    "id": "ec",
+    "iso2": "EC",
+    "nameKo": "에콰도르",
+    "nameEn": "Ecuador",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/ec.svg"
+  },
+  {
+    "id": "et",
+    "iso2": "ET",
+    "nameKo": "에티오피아",
+    "nameEn": "Ethiopia",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/et.svg"
+  },
+  {
+    "id": "sv",
+    "iso2": "SV",
+    "nameKo": "엘살바도르",
+    "nameEn": "El Salvador",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 중앙아메리카",
+    "flagUrl": "https://flagcdn.com/sv.svg"
+  },
+  {
+    "id": "gb",
+    "iso2": "GB",
+    "nameKo": "영국",
+    "nameEn": "United Kingdom",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/gb.svg"
+  },
+  {
+    "id": "vg",
+    "iso2": "VG",
+    "nameKo": "영국령 버진아일랜드",
+    "nameEn": "British Virgin Islands",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/vg.svg"
+  },
+  {
+    "id": "io",
+    "iso2": "IO",
+    "nameKo": "영국령 인도양 지역",
+    "nameEn": "British Indian Ocean Territory",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/io.svg"
+  },
+  {
+    "id": "ye",
+    "iso2": "YE",
+    "nameKo": "예멘",
+    "nameEn": "Yemen",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/ye.svg"
+  },
+  {
+    "id": "om",
+    "iso2": "OM",
+    "nameKo": "오만",
+    "nameEn": "Oman",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/om.svg"
+  },
+  {
+    "id": "at",
+    "iso2": "AT",
+    "nameKo": "오스트리아",
+    "nameEn": "Austria",
+    "category": "유럽",
+    "locationLabel": "유럽 · Central Europe",
+    "flagUrl": "https://flagcdn.com/at.svg"
+  },
+  {
+    "id": "hn",
+    "iso2": "HN",
+    "nameKo": "온두라스",
+    "nameEn": "Honduras",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 중앙아메리카",
+    "flagUrl": "https://flagcdn.com/hn.svg"
+  },
+  {
+    "id": "ax",
+    "iso2": "AX",
+    "nameKo": "올란드 제도",
+    "nameEn": "Åland Islands",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/ax.svg"
+  },
+  {
+    "id": "wf",
+    "iso2": "WF",
+    "nameKo": "왈리스 푸투나",
+    "nameEn": "Wallis and Futuna",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/wf.svg"
+  },
+  {
+    "id": "jo",
+    "iso2": "JO",
+    "nameKo": "요르단",
+    "nameEn": "Jordan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/jo.svg"
+  },
+  {
+    "id": "ug",
+    "iso2": "UG",
+    "nameKo": "우간다",
+    "nameEn": "Uganda",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/ug.svg"
+  },
+  {
+    "id": "uy",
+    "iso2": "UY",
+    "nameKo": "우루과이",
+    "nameEn": "Uruguay",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/uy.svg"
+  },
+  {
+    "id": "uz",
+    "iso2": "UZ",
+    "nameKo": "우즈베키스탄",
+    "nameEn": "Uzbekistan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 중앙아시아",
+    "flagUrl": "https://flagcdn.com/uz.svg"
+  },
+  {
+    "id": "ua",
+    "iso2": "UA",
+    "nameKo": "우크라이나",
+    "nameEn": "Ukraine",
+    "category": "유럽",
+    "locationLabel": "유럽 · 동유럽",
+    "flagUrl": "https://flagcdn.com/ua.svg"
+  },
+  {
+    "id": "iq",
+    "iso2": "IQ",
+    "nameKo": "이라크",
+    "nameEn": "Iraq",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/iq.svg"
+  },
+  {
+    "id": "ir",
+    "iso2": "IR",
+    "nameKo": "이란",
+    "nameEn": "Iran",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/ir.svg"
+  },
+  {
+    "id": "il",
+    "iso2": "IL",
+    "nameKo": "이스라엘",
+    "nameEn": "Israel",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/il.svg"
+  },
+  {
+    "id": "eg",
+    "iso2": "EG",
+    "nameKo": "이집트",
+    "nameEn": "Egypt",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 북아프리카",
+    "flagUrl": "https://flagcdn.com/eg.svg"
+  },
+  {
+    "id": "it",
+    "iso2": "IT",
+    "nameKo": "이탈리아",
+    "nameEn": "Italy",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/it.svg"
+  },
+  {
+    "id": "in",
+    "iso2": "IN",
+    "nameKo": "인도",
+    "nameEn": "India",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/in.svg"
+  },
+  {
+    "id": "id",
+    "iso2": "ID",
+    "nameKo": "인도네시아",
+    "nameEn": "Indonesia",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/id.svg"
+  },
+  {
+    "id": "jp",
+    "iso2": "JP",
+    "nameKo": "일본",
+    "nameEn": "Japan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 태평양",
+    "flagUrl": "https://flagcdn.com/jp.svg"
+  },
+  {
+    "id": "jm",
+    "iso2": "JM",
+    "nameKo": "자메이카",
+    "nameEn": "Jamaica",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/jm.svg"
+  },
+  {
+    "id": "zm",
+    "iso2": "ZM",
+    "nameKo": "잠비아",
+    "nameEn": "Zambia",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/zm.svg"
+  },
+  {
+    "id": "je",
+    "iso2": "JE",
+    "nameKo": "저지 섬",
+    "nameEn": "Jersey",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/je.svg"
+  },
+  {
+    "id": "gq",
+    "iso2": "GQ",
+    "nameKo": "적도 기니",
+    "nameEn": "Equatorial Guinea",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/gq.svg"
+  },
+  {
+    "id": "kp",
+    "iso2": "KP",
+    "nameKo": "조선",
+    "nameEn": "North Korea",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동아시아",
+    "flagUrl": "https://flagcdn.com/kp.svg"
+  },
+  {
+    "id": "ge",
+    "iso2": "GE",
+    "nameKo": "조지아",
+    "nameEn": "Georgia",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/ge.svg"
+  },
+  {
+    "id": "cn",
+    "iso2": "CN",
+    "nameKo": "중국",
+    "nameEn": "China",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동아시아",
+    "flagUrl": "https://flagcdn.com/cn.svg"
+  },
+  {
+    "id": "cf",
+    "iso2": "CF",
+    "nameKo": "중앙아프리카 공화국",
+    "nameEn": "Central African Republic",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/cf.svg"
+  },
+  {
+    "id": "dj",
+    "iso2": "DJ",
+    "nameKo": "지부티",
+    "nameEn": "Djibouti",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/dj.svg"
+  },
+  {
+    "id": "gi",
+    "iso2": "GI",
+    "nameKo": "지브롤터",
+    "nameEn": "Gibraltar",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/gi.svg"
+  },
+  {
+    "id": "zw",
+    "iso2": "ZW",
+    "nameKo": "짐바브웨",
+    "nameEn": "Zimbabwe",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 남아프리카",
+    "flagUrl": "https://flagcdn.com/zw.svg"
+  },
+  {
+    "id": "td",
+    "iso2": "TD",
+    "nameKo": "차드",
+    "nameEn": "Chad",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/td.svg"
+  },
+  {
+    "id": "cz",
+    "iso2": "CZ",
+    "nameKo": "체코",
+    "nameEn": "Czechia",
+    "category": "유럽",
+    "locationLabel": "유럽 · Central Europe",
+    "flagUrl": "https://flagcdn.com/cz.svg"
+  },
+  {
+    "id": "cl",
+    "iso2": "CL",
+    "nameKo": "칠레",
+    "nameEn": "Chile",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/cl.svg"
+  },
+  {
+    "id": "bq",
+    "iso2": "BQ",
+    "nameKo": "카리브 네덜란드",
+    "nameEn": "Caribbean Netherlands",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/bq.svg"
+  },
+  {
+    "id": "cm",
+    "iso2": "CM",
+    "nameKo": "카메룬",
+    "nameEn": "Cameroon",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/cm.svg"
+  },
+  {
+    "id": "cv",
+    "iso2": "CV",
+    "nameKo": "카보베르데",
+    "nameEn": "Cape Verde",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/cv.svg"
+  },
+  {
+    "id": "kz",
+    "iso2": "KZ",
+    "nameKo": "카자흐스탄",
+    "nameEn": "Kazakhstan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 중앙아시아",
+    "flagUrl": "https://flagcdn.com/kz.svg"
+  },
+  {
+    "id": "qa",
+    "iso2": "QA",
+    "nameKo": "카타르",
+    "nameEn": "Qatar",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/qa.svg"
+  },
+  {
+    "id": "kh",
+    "iso2": "KH",
+    "nameKo": "캄보디아",
+    "nameEn": "Cambodia",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/kh.svg"
+  },
+  {
+    "id": "ca",
+    "iso2": "CA",
+    "nameKo": "캐나다",
+    "nameEn": "Canada",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 북아메리카",
+    "flagUrl": "https://flagcdn.com/ca.svg"
+  },
+  {
+    "id": "ke",
+    "iso2": "KE",
+    "nameKo": "케냐",
+    "nameEn": "Kenya",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/ke.svg"
+  },
+  {
+    "id": "ky",
+    "iso2": "KY",
+    "nameKo": "케이맨 제도",
+    "nameEn": "Cayman Islands",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/ky.svg"
+  },
+  {
+    "id": "km",
+    "iso2": "KM",
+    "nameKo": "코모로",
+    "nameEn": "Comoros",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/km.svg"
+  },
+  {
+    "id": "xk",
+    "iso2": "XK",
+    "nameKo": "코소보",
+    "nameEn": "Kosovo",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/xk.svg"
+  },
+  {
+    "id": "cr",
+    "iso2": "CR",
+    "nameKo": "코스타리카",
+    "nameEn": "Costa Rica",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 중앙아메리카",
+    "flagUrl": "https://flagcdn.com/cr.svg"
+  },
+  {
+    "id": "cc",
+    "iso2": "CC",
+    "nameKo": "코코스 제도",
+    "nameEn": "Cocos (Keeling) Islands",
+    "category": "아시아",
+    "locationLabel": "아시아 · Australia and New Zealand",
+    "flagUrl": "https://flagcdn.com/cc.svg"
+  },
+  {
+    "id": "ci",
+    "iso2": "CI",
+    "nameKo": "코트디부아르",
+    "nameEn": "Ivory Coast",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/ci.svg"
+  },
+  {
+    "id": "co",
+    "iso2": "CO",
+    "nameKo": "콜롬비아",
+    "nameEn": "Colombia",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/co.svg"
+  },
+  {
+    "id": "cg",
+    "iso2": "CG",
+    "nameKo": "콩고",
+    "nameEn": "Republic of the Congo",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/cg.svg"
+  },
+  {
+    "id": "cd",
+    "iso2": "CD",
+    "nameKo": "콩고 민주 공화국",
+    "nameEn": "DR Congo",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 중앙아프리카",
+    "flagUrl": "https://flagcdn.com/cd.svg"
+  },
+  {
+    "id": "cu",
+    "iso2": "CU",
+    "nameKo": "쿠바",
+    "nameEn": "Cuba",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/cu.svg"
+  },
+  {
+    "id": "kw",
+    "iso2": "KW",
+    "nameKo": "쿠웨이트",
+    "nameEn": "Kuwait",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/kw.svg"
+  },
+  {
+    "id": "ck",
+    "iso2": "CK",
+    "nameKo": "쿡 제도",
+    "nameEn": "Cook Islands",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/ck.svg"
+  },
+  {
+    "id": "cw",
+    "iso2": "CW",
+    "nameKo": "퀴라소",
+    "nameEn": "Curaçao",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/cw.svg"
+  },
+  {
+    "id": "hr",
+    "iso2": "HR",
+    "nameKo": "크로아티아",
+    "nameEn": "Croatia",
+    "category": "유럽",
+    "locationLabel": "유럽 · Southeast Europe",
+    "flagUrl": "https://flagcdn.com/hr.svg"
+  },
+  {
+    "id": "cx",
+    "iso2": "CX",
+    "nameKo": "크리스마스 섬",
+    "nameEn": "Christmas Island",
+    "category": "아시아",
+    "locationLabel": "아시아 · Australia and New Zealand",
+    "flagUrl": "https://flagcdn.com/cx.svg"
+  },
+  {
+    "id": "kg",
+    "iso2": "KG",
+    "nameKo": "키르기스스탄",
+    "nameEn": "Kyrgyzstan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 중앙아시아",
+    "flagUrl": "https://flagcdn.com/kg.svg"
+  },
+  {
+    "id": "ki",
+    "iso2": "KI",
+    "nameKo": "키리바시",
+    "nameEn": "Kiribati",
+    "category": "기타",
+    "locationLabel": "기타 · 미크로네시아",
+    "flagUrl": "https://flagcdn.com/ki.svg"
+  },
+  {
+    "id": "cy",
+    "iso2": "CY",
+    "nameKo": "키프로스",
+    "nameEn": "Cyprus",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/cy.svg"
+  },
+  {
+    "id": "tj",
+    "iso2": "TJ",
+    "nameKo": "타지키스탄",
+    "nameEn": "Tajikistan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 중앙아시아",
+    "flagUrl": "https://flagcdn.com/tj.svg"
+  },
+  {
+    "id": "tz",
+    "iso2": "TZ",
+    "nameKo": "탄자니아",
+    "nameEn": "Tanzania",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 동아프리카",
+    "flagUrl": "https://flagcdn.com/tz.svg"
+  },
+  {
+    "id": "th",
+    "iso2": "TH",
+    "nameKo": "태국",
+    "nameEn": "Thailand",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/th.svg"
+  },
+  {
+    "id": "tc",
+    "iso2": "TC",
+    "nameKo": "터크스 케이커스 제도",
+    "nameEn": "Turks and Caicos Islands",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/tc.svg"
+  },
+  {
+    "id": "tr",
+    "iso2": "TR",
+    "nameKo": "터키",
+    "nameEn": "Turkey",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서아시아",
+    "flagUrl": "https://flagcdn.com/tr.svg"
+  },
+  {
+    "id": "tg",
+    "iso2": "TG",
+    "nameKo": "토고",
+    "nameEn": "Togo",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 서아프리카",
+    "flagUrl": "https://flagcdn.com/tg.svg"
+  },
+  {
+    "id": "tk",
+    "iso2": "TK",
+    "nameKo": "토켈라우",
+    "nameEn": "Tokelau",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/tk.svg"
+  },
+  {
+    "id": "to",
+    "iso2": "TO",
+    "nameKo": "통가",
+    "nameEn": "Tonga",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/to.svg"
+  },
+  {
+    "id": "tm",
+    "iso2": "TM",
+    "nameKo": "투르크메니스탄",
+    "nameEn": "Turkmenistan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 중앙아시아",
+    "flagUrl": "https://flagcdn.com/tm.svg"
+  },
+  {
+    "id": "tv",
+    "iso2": "TV",
+    "nameKo": "투발루",
+    "nameEn": "Tuvalu",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/tv.svg"
+  },
+  {
+    "id": "tn",
+    "iso2": "TN",
+    "nameKo": "튀니지",
+    "nameEn": "Tunisia",
+    "category": "아프리카",
+    "locationLabel": "아프리카 · 북아프리카",
+    "flagUrl": "https://flagcdn.com/tn.svg"
+  },
+  {
+    "id": "tt",
+    "iso2": "TT",
+    "nameKo": "트리니다드 토바고",
+    "nameEn": "Trinidad and Tobago",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/tt.svg"
+  },
+  {
+    "id": "pa",
+    "iso2": "PA",
+    "nameKo": "파나마",
+    "nameEn": "Panama",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 중앙아메리카",
+    "flagUrl": "https://flagcdn.com/pa.svg"
+  },
+  {
+    "id": "py",
+    "iso2": "PY",
+    "nameKo": "파라과이",
+    "nameEn": "Paraguay",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/py.svg"
+  },
+  {
+    "id": "pk",
+    "iso2": "PK",
+    "nameKo": "파키스탄",
+    "nameEn": "Pakistan",
+    "category": "아시아",
+    "locationLabel": "아시아 · 남아시아",
+    "flagUrl": "https://flagcdn.com/pk.svg"
+  },
+  {
+    "id": "pg",
+    "iso2": "PG",
+    "nameKo": "파푸아뉴기니",
+    "nameEn": "Papua New Guinea",
+    "category": "기타",
+    "locationLabel": "기타 · 멜라네시아",
+    "flagUrl": "https://flagcdn.com/pg.svg"
+  },
+  {
+    "id": "pw",
+    "iso2": "PW",
+    "nameKo": "팔라우",
+    "nameEn": "Palau",
+    "category": "기타",
+    "locationLabel": "기타 · 미크로네시아",
+    "flagUrl": "https://flagcdn.com/pw.svg"
+  },
+  {
+    "id": "ps",
+    "iso2": "PS",
+    "nameKo": "팔레스타인",
+    "nameEn": "Palestine",
+    "category": "아시아",
+    "locationLabel": "아시아 · 서아시아",
+    "flagUrl": "https://flagcdn.com/ps.svg"
+  },
+  {
+    "id": "fo",
+    "iso2": "FO",
+    "nameKo": "페로 제도",
+    "nameEn": "Faroe Islands",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/fo.svg"
+  },
+  {
+    "id": "pe",
+    "iso2": "PE",
+    "nameKo": "페루",
+    "nameEn": "Peru",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/pe.svg"
+  },
+  {
+    "id": "pt",
+    "iso2": "PT",
+    "nameKo": "포르투갈",
+    "nameEn": "Portugal",
+    "category": "유럽",
+    "locationLabel": "유럽 · 남유럽",
+    "flagUrl": "https://flagcdn.com/pt.svg"
+  },
+  {
+    "id": "fk",
+    "iso2": "FK",
+    "nameKo": "포클랜드 제도",
+    "nameEn": "Falkland Islands",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/fk.svg"
+  },
+  {
+    "id": "pl",
+    "iso2": "PL",
+    "nameKo": "폴란드",
+    "nameEn": "Poland",
+    "category": "유럽",
+    "locationLabel": "유럽 · Central Europe",
+    "flagUrl": "https://flagcdn.com/pl.svg"
+  },
+  {
+    "id": "pr",
+    "iso2": "PR",
+    "nameKo": "푸에르토리코",
+    "nameEn": "Puerto Rico",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 카리브해",
+    "flagUrl": "https://flagcdn.com/pr.svg"
+  },
+  {
+    "id": "fr",
+    "iso2": "FR",
+    "nameKo": "프랑스",
+    "nameEn": "France",
+    "category": "유럽",
+    "locationLabel": "유럽 · 서유럽",
+    "flagUrl": "https://flagcdn.com/fr.svg"
+  },
+  {
+    "id": "gf",
+    "iso2": "GF",
+    "nameKo": "프랑스령 기아나",
+    "nameEn": "French Guiana",
+    "category": "아메리카",
+    "locationLabel": "아메리카 · 남아메리카",
+    "flagUrl": "https://flagcdn.com/gf.svg"
+  },
+  {
+    "id": "tf",
+    "iso2": "TF",
+    "nameKo": "프랑스령 남부와 남극 지역",
+    "nameEn": "French Southern and Antarctic Lands",
+    "category": "기타",
+    "locationLabel": "기타 · Antarctic",
+    "flagUrl": "https://flagcdn.com/tf.svg"
+  },
+  {
+    "id": "pf",
+    "iso2": "PF",
+    "nameKo": "프랑스령 폴리네시아",
+    "nameEn": "French Polynesia",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/pf.svg"
+  },
+  {
+    "id": "fj",
+    "iso2": "FJ",
+    "nameKo": "피지",
+    "nameEn": "Fiji",
+    "category": "기타",
+    "locationLabel": "오세아니아 인근 · 태평양",
+    "flagUrl": "https://flagcdn.com/fj.svg"
+  },
+  {
+    "id": "fi",
+    "iso2": "FI",
+    "nameKo": "핀란드",
+    "nameEn": "Finland",
+    "category": "유럽",
+    "locationLabel": "유럽 · 북유럽",
+    "flagUrl": "https://flagcdn.com/fi.svg"
+  },
+  {
+    "id": "ph",
+    "iso2": "PH",
+    "nameKo": "필리핀",
+    "nameEn": "Philippines",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동남아시아",
+    "flagUrl": "https://flagcdn.com/ph.svg"
+  },
+  {
+    "id": "pn",
+    "iso2": "PN",
+    "nameKo": "핏케언 제도",
+    "nameEn": "Pitcairn Islands",
+    "category": "기타",
+    "locationLabel": "기타 · 폴리네시아",
+    "flagUrl": "https://flagcdn.com/pn.svg"
+  },
+  {
+    "id": "hm",
+    "iso2": "HM",
+    "nameKo": "허드 맥도널드 제도",
+    "nameEn": "Heard Island and McDonald Islands",
+    "category": "기타",
+    "locationLabel": "기타 · Antarctic",
+    "flagUrl": "https://flagcdn.com/hm.svg"
+  },
+  {
+    "id": "hu",
+    "iso2": "HU",
+    "nameKo": "헝가리",
+    "nameEn": "Hungary",
+    "category": "유럽",
+    "locationLabel": "유럽 · Central Europe",
+    "flagUrl": "https://flagcdn.com/hu.svg"
+  },
+  {
+    "id": "au",
+    "iso2": "AU",
+    "nameKo": "호주",
+    "nameEn": "Australia",
+    "category": "기타",
+    "locationLabel": "기타 · Australia and New Zealand",
+    "flagUrl": "https://flagcdn.com/au.svg"
+  },
+  {
+    "id": "hk",
+    "iso2": "HK",
+    "nameKo": "홍콩",
+    "nameEn": "Hong Kong",
+    "category": "아시아",
+    "locationLabel": "아시아 · 동아시아",
+    "flagUrl": "https://flagcdn.com/hk.svg"
+  }
+]
