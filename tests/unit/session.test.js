@@ -71,6 +71,7 @@ describe('session flow', () => {
 
     const recovered = clearRetryableError(session);
 
+    expect(recovered.queue).toEqual(session.queue);
     expect(recovered).toEqual({
       category: '전체',
       queue: ['BRA', 'JPN', 'KOR'],
@@ -80,5 +81,13 @@ describe('session flow', () => {
       error: null,
       progressPercent: 33,
     });
+  });
+
+  it('records retryable error type without changing progress', () => {
+    const session = markRetryableError(createSession(sampleCountries, '전체', reverseShuffle), 'countries');
+
+    expect(session.error).toEqual({ type: 'countries' });
+    expect(session.completedCount).toBe(0);
+    expect(session.currentIndex).toBe(0);
   });
 });

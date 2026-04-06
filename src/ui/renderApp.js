@@ -2,9 +2,15 @@ import { homeView } from './views/homeView.js';
 import { categoryView } from './views/categoryView.js';
 import { quizView } from './views/quizView.js';
 import { completionView } from './views/completionView.js';
+import { errorView } from './views/errorView.js';
 
 export function renderApp(root, state) {
   if (!root) {
+    return;
+  }
+
+  if (state.error) {
+    root.innerHTML = errorView(state.error.message);
     return;
   }
 

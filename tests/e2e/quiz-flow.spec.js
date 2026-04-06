@@ -16,3 +16,17 @@ test('user can pick a category, reveal an answer, and advance progress', async (
   await page.getByRole('button', { name: '다음 문제' }).click();
   await expect(page.locator('[data-progress-value]')).toContainText('%');
 });
+
+test('retry button does not reset progress when the current flag image fails', async ({ page }) => {
+  await page.route('**/flagcdn.com/*.svg', (route) => route.abort());
+  await page.goto('/');
+  await page.getByRole('button', { name: '전체 퀴즈' }).click();
+
+  await expect(page.getByRole('button', { name: '다시 시도' })).toBeVisible();
+
+  await page.unroute('**/flagcdn.com/*.svg');
+  await page.getByRole('button', { name: '다시 시도' }).click();
+
+  await expect(page.locator('[data-progress-value]')).toContainText('0%');
+  await expect(page.locator('[data-flag-image]')).toBeVisible();
+});

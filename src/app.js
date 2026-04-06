@@ -1,5 +1,12 @@
 import { loadCountries } from './data/loadCountries.js';
-import { advanceSession, createSession, revealCurrentAnswer } from './lib/session.js';
+import {
+  advanceSession,
+  clearRetryableError,
+  createSession,
+  markRetryableError,
+  revealCurrentAnswer,
+} from './lib/session.js';
+import { preloadFlag } from './lib/preloadFlag.js';
 import { renderApp } from './ui/renderApp.js';
 
 function buildCountryIndex(countries) {
@@ -13,6 +20,15 @@ function getCurrentCountry(state) {
 
   const currentId = state.session.queue[state.session.currentIndex];
   return currentId ? state.countriesById[currentId] ?? null : null;
+}
+
+function getNextCountry(state) {
+  if (!state.session) {
+    return null;
+  }
+
+  const nextId = state.session.queue[state.session.currentIndex + 1];
+  return nextId ? state.countriesById[nextId] ?? null : null;
 }
 
 function toViewState(state) {
@@ -29,21 +45,79 @@ function toViewState(state) {
   return {
     ...state,
     currentCountry,
+    nextCountry: getNextCountry(state),
   };
 }
 
 export async function mountApp(root) {
-  const countries = await loadCountries();
-
   let state = {
     view: 'home',
-    countries,
-    countriesById: buildCountryIndex(countries),
+    countries: [],
+    countriesById: {},
     session: null,
+    error: null,
   };
 
-  const update = (nextState) => {
-    state = nextState;
+  async function hydrateCountries(nextState = state) {
+    try {
+      const countries = await loadCountries();
+      return {
+        ...nextState,
+        countries,
+        countriesById: buildCountryIndex(countries),
+        error: null,
+      };
+    } catch {
+      return {
+        ...nextState,
+        error: {
+          type: 'countries',
+          message: '다시 시도해 주세요.',
+        },
+      };
+    }
+  }
+
+  async function ensureQuizReady(nextState) {
+    if (nextState.view !== 'quiz' || !nextState.session) {
+      return nextState;
+    }
+
+    const viewState = toViewState(nextState);
+    if (!viewState.currentCountry) {
+      return {
+        ...nextState,
+        view: 'completion',
+        error: null,
+      };
+    }
+
+    try {
+      await preloadFlag(viewState.currentCountry.flagUrl);
+      if (viewState.nextCountry) {
+        void preloadFlag(viewState.nextCountry.flagUrl).catch(() => undefined);
+      }
+
+      return {
+        ...nextState,
+        session: clearRetryableError(nextState.session),
+        error: null,
+      };
+    } catch {
+      return {
+        ...nextState,
+        session: markRetryableError(nextState.session, 'image'),
+        error: {
+          type: 'image',
+          message: '다시 시도해 주세요.',
+        },
+      };
+    }
+  }
+
+  const update = async (nextState) => {
+    const readyState = await ensureQuizReady(nextState);
+    state = readyState;
     renderApp(root, toViewState(state));
   };
 
@@ -56,7 +130,7 @@ export async function mountApp(root) {
     const { action, category } = button.dataset;
 
     if (action === 'start-all') {
-      update({
+      void update({
         ...state,
         view: 'quiz',
         session: createSession(state.countries, '전체'),
@@ -65,25 +139,27 @@ export async function mountApp(root) {
     }
 
     if (action === 'open-categories') {
-      update({
+      void update({
         ...state,
         view: 'category',
         session: null,
+        error: null,
       });
       return;
     }
 
     if (action === 'go-home' || action === 'restart-quiz') {
-      update({
+      void update({
         ...state,
         view: 'home',
         session: null,
+        error: null,
       });
       return;
     }
 
     if (action === 'pick-category' && category) {
-      update({
+      void update({
         ...state,
         view: 'quiz',
         session: createSession(state.countries, category),
@@ -92,7 +168,7 @@ export async function mountApp(root) {
     }
 
     if (action === 'reveal-answer' && state.session) {
-      update({
+      void update({
         ...state,
         session: revealCurrentAnswer(state.session),
       });
@@ -100,12 +176,32 @@ export async function mountApp(root) {
     }
 
     if (action === 'next-question' && state.session) {
-      update({
+      void update({
         ...state,
         session: advanceSession(state.session),
       });
+      return;
+    }
+
+    if (action === 'retry') {
+      if (state.error?.type === 'countries') {
+        void hydrateCountries({
+          ...state,
+          error: null,
+        }).then(update);
+        return;
+      }
+
+      if (state.error?.type === 'image' && state.session) {
+        void update({
+          ...state,
+          error: null,
+          session: clearRetryableError(state.session),
+        });
+      }
     }
   });
 
-  update(state);
+  state = await hydrateCountries(state);
+  await update(state);
 }
